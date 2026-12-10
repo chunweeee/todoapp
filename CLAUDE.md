@@ -4,15 +4,13 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-A single-page to-do tracker. The current version is `index-v3.html` (HTML + CSS + vanilla JS in one file). No build step, no dependencies, no server, no package manager, no test suite, not a git repo. To run it, open `index-v3.html` in a browser (note: `file://` pages may block `localStorage` in some embedded browsers; serve the folder with any static server if so).
-
-Earlier versions are kept for reference and should not be edited unless asked: `index.html` (v1: tasks, priority, status) and `index-v2.html` (v2: adds created/completed dates, reminders, theme).
+A single-page to-do tracker. The current version is `index.html` (HTML + CSS + vanilla JS in one file). No build step, no dependencies, no server, no package manager, no test suite. It is a git repo; the only app file is `index.html` (older v1/v2 live in git history). To run it, open `index.html` in a browser (note: `file://` pages may block `localStorage` in some embedded browsers; serve the folder with any static server if so).
 
 Docs: `README-v3.md` (user guide, data/storage reference, developer guide, known limitations, test checklist), `PLAN-v3.md` (the v3 implementation spec and manual test checklist), `PLAN.md` (scope summary). Check changes against the checklist in `PLAN-v3.md` section 6 / `README-v3.md` section 6, and keep `README-v3.md` accurate when behaviour changes.
 
 Keep it dependency-free and in one file. Out of scope: sync/accounts, drag-to-reorder, importing CSV, background/push reminders (reminders fire only while the page is open).
 
-## Architecture (index-v3.html)
+## Architecture (index.html)
 
 All logic is one IIFE in the `<script>` block. Key points that span several functions:
 

@@ -1,12 +1,12 @@
 # My To-Do v3
 
-A single-page to-do tracker. The whole app is one file, `index-v3.html` (HTML, CSS and vanilla JavaScript). No build step, no dependencies, no server.
+A single-page to-do tracker. The whole app is one file, `index.html` (HTML, CSS and vanilla JavaScript). No build step, no dependencies, no server.
 
 v3 adds to v2: repeating tasks, search/filters/quick views, JSON/CSV export and JSON import, subtasks/notes/tags, undo, keyboard shortcuts, a stats dialog and a dark/light theme.
 
 ## 1. How to run
 
-- Double-click `index-v3.html` (or open it in any modern browser). That is all.
+- Double-click `index.html` (or open it in any modern browser). That is all.
 - Data lives in the browser's `localStorage`, so it is **per browser, per device, per file location/origin**. A different browser, a different profile, a private window, or a different device sees an empty list. Use Export JSON (Data button) to move or back up your tasks.
 - Opening the file from a different path or via a local server can count as a different origin and show different (empty) data.
 
@@ -137,7 +137,7 @@ All time fields (`createdAt`, `reminderAt`, `completedAt`, `repeatFrom`) must be
 
 ## 4. Developer guide
 
-Everything is in one IIFE in the `<script>` block of `index-v3.html`. Keep it dependency-free and one file.
+Everything is in one IIFE in the `<script>` block of `index.html`. Keep it dependency-free and one file.
 
 **State**: a single in-memory `tasks` array, plus `filters`, `expanded`, `autoOpened`, `undoStack`, `notified`, `pendingFocus`, `pendingImport`. Id- or tag-keyed maps (`expanded`, `autoOpened`, `notified`, and the `seen` maps) are `Object.create(null)`, so ids such as `constructor` or a tag `__proto__` are safe. Mutations call `save()` then `render()` (and usually `tick()`).
 

@@ -1,6 +1,6 @@
 # To-Do v3: Implementation Spec
 
-Target file: `index-v3.html` (started as a copy of `index-v2.html`). Constraints: one file, no dependencies, `textContent` only (never `innerHTML`), no inline `onclick`.
+Target file: `index.html` (started as a copy of the old v2 file, now removed; see git history). Constraints: one file, no dependencies, `textContent` only (never `innerHTML`), no inline `onclick`.
 
 Features: (1) repeating tasks, (2) search/filters/quick views, (3) export/import, (4) subtasks/notes/tags, (5) undo + shortcuts + stats.
 

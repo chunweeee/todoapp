@@ -6,9 +6,9 @@ A personal task tracker as a single HTML page. No install, no server, no build s
 ## Versions
 | File | Scope |
 |---|---|
-| `index.html` (v1) | Tasks with priority (Low/Medium/High) and status (To Do/In Progress/Done); Completed section; edit, delete. |
-| `index-v2.html` (v2) | v1 plus created date, completed date, date/time reminders (banner, snooze, optional desktop notifications), dark/light theme. |
-| `index-v3.html` (v3, current) | v2 plus the five features below. |
+| v1 (in git history) | Tasks with priority (Low/Medium/High) and status (To Do/In Progress/Done); Completed section; edit, delete. |
+| v2 (in git history) | v1 plus created date, completed date, date/time reminders (banner, snooze, optional desktop notifications), dark/light theme. |
+| `index.html` (v3, current, the only app file) | v2 plus the five features below. |
 
 ## v3 scope
 1. **Repeating tasks:** daily, weekly, weekdays, monthly. Completing a task spawns the next occurrence; month-end safe; skips missed slots when overdue.
