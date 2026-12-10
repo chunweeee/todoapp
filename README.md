@@ -1,4 +1,4 @@
-# My To-Do v3
+# My To-Do
 
 A single-page to-do tracker. The whole app is one file, `index.html` (HTML, CSS and vanilla JavaScript). No build step, no dependencies, no server.
 
